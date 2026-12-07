@@ -234,20 +234,3 @@ hyperfine --warmup 1 --runs 10 \
   'bash -c "cat /tmp/dados_1gb.txt | grep teste | tr a-z A-Z | wc -l"'
 rm -f /tmp/dados_1gb.txt /tmp/bench_out.txt
 ```
-
----
-
-## Estrutura do Repositório
-
-```text
-PROJETO-Interpretador-de-Comandos-POSIX/projeto_shell/
-├── shell.c                     # Código-fonte completo do interpretador POSIX
-
-└── benchmarks/
-    ├── bench_spawn.sh          # Carga de trabalho do Experimento A (1.000x /bin/true)
-    ├── bench_script.sh         # Carga de trabalho do Experimento B (400 comandos mistos)
-    ├── res_criacao.md          # Tabela exportada pelo hyperfine (Experimento A)
-    ├── res_criacao.json        # Dados brutos estatísticos (Experimento A)
-    ├── res_script.md           # Tabela exportada pelo hyperfine (Experimento B)
-    └── res_script.json         # Dados brutos estatísticos (Experimento B)
-```
